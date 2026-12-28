@@ -18,9 +18,9 @@
   "author": "",
   "license": "MIT",
   "dependencies": {
-    "@ffmpeg/ffmpeg": "^0.12.10",
-    "@ffmpeg/util": "^0.12.1",
-    "@ffmpeg/core": "^0.12.6"
+    "@ffmpeg/ffmpeg": "^0.13.0",
+    "@ffmpeg/util": "^0.13.0",
+    "@ffmpeg/core": "^0.13.0"
   },
   "devDependencies": {
     "http-server": "^14.1.1"
